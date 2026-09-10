@@ -1,15 +1,24 @@
 ## About Me
 
-I'm Kemal, a sophomore Computer Science student at Orta Doğu Teknik Üniversitesi (METU).
+I'm Kemal, a junior Computer Engineering student at Middle East Technical University (METU).
 
 ## Currently Learning
-- C Programming
-- Probability and Statistics
-- Digital Logic Design
-- Formal Languages and Automata Theory
+- System Design
+- Apache Kafka
+- Docker and Docker Compose
+- Redis
+- PostgreSQL
 
 ## Skills
 - Python (Basic)
+- C Programming
+
+## Course-Work
+- Discrete Mathematics
+- Probability and Statistics
+- Linear Algebra
+- Digital Logic Design
+- Formal Languages and Automata Theory
 
 ## Interests
 - Systems Programming
